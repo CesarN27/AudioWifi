@@ -23,7 +23,7 @@ void WebSocketManager::begin() {
 void WebSocketManager::loop() {
     webSocket.loop();
 }
-void WebSocketManager::sendTXT(const String& msg) {
+void WebSocketManager::sendTXT(String& msg) {
     webSocket.broadcastTXT(msg);
 }
 void WebSocketManager::sendAudioFrame(const uint8_t *data, size_t len)
